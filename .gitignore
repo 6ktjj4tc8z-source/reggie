@@ -1,0 +1,22 @@
+# 编译产物
+target/
+*.class
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# 日志
+*.log
+logs/
+
+# 运行时上传的文件
+img/
+*.png
+!src/**/images/**
+!src/**/*.png
+
+# 系统文件
+.DS_Store
+Thumbs.db
